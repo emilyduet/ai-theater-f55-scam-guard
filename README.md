@@ -104,4 +104,6 @@ docs/             README 截圖
 - **Concept Skill only.** For custom development (your own handbook, systems and rules), email **iii.emily.duet@gmail.com**.
 - Limitations: sample handbook (not an official procedure), simple keyword retrieval, keyword-based hand-off, answers only (no actions), localhost only, no auth.
 
-MIT License © 2026 EmilyDuet
+授權：[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。可以分享和修改，請標示 EmilyDuet 並附上原版連結；不可以商業使用。
+
+Licensed under CC BY-NC 4.0 © 2026 EmilyDuet

@@ -1,3 +1,4 @@
+# EmilyDuet｜https://github.com/emilyduet/ai-theater-agents｜CC BY-NC 4.0，分享請標示出處、不可商用
 """問答網頁 / Q&A web UI:  python web.py --brain claude   →  http://127.0.0.1:8765  （只開在本機 / localhost only）"""
 import argparse, json, sys, urllib.parse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
