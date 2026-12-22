@@ -1,5 +1,9 @@
 # 防詐助理｜數位員工 Skill（AI 劇場 F55）
 
+**防詐騙 AI：對照常見話術、整理長輩的來電報告，匯款前先提醒。**
+
+*AI scam-guard assistant: compares calls with common scam scripts and prepares a monthly call report for the family. Blocking and transfers stay with the person. (UI and sample data in Traditional Chinese.)*
+
 > **先有雞還是先有蛋？先有 demo，還是先有劇場？**
 > 我們先拍了 AI 劇場 F55《她知道是假的》，再把片裡的 AI 員工，做成你自己的 AI 可以裝上的 Skill。
 
